@@ -1,5 +1,4 @@
-name: Build BioCut AI Studio APK
-
+name:Build BioCut AI Studio APK
 on:
   push:
     branches: [ main, master ]
